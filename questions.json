@@ -1,0 +1,78 @@
+{
+  "html-css": {
+    "title": "HTML & CSS",
+    "description": "Build your foundation in web page structure and styling.",
+    "icon": "</>",
+    "color": "violet",
+    "durationMinutes": 10,
+    "questions": [
+      {"id":"hc-01","question":"What does HTML stand for?","options":["HyperText Markup Language","HighText Machine Language","Hyper Transfer Markup Link","Home Tool Markup Language"],"answer":0,"explanation":"HTML stands for HyperText Markup Language. It defines the structure and content of web pages."},
+      {"id":"hc-02","question":"Which HTML element is used for the largest heading by default?","options":["<head>","<h6>","<h1>","<header>"],"answer":2,"explanation":"The <h1> element represents the highest-level heading; <h6> is the lowest."},
+      {"id":"hc-03","question":"Which attribute connects a label to a form input?","options":["name","for","class","target"],"answer":1,"explanation":"The label's for attribute should match the input element's id."},
+      {"id":"hc-04","question":"Which CSS property changes the text colour?","options":["font-style","background","color","text-decoration"],"answer":2,"explanation":"The color property sets the foreground colour of an element's text."},
+      {"id":"hc-05","question":"Which selector targets an element with id main?","options":[".main","#main","main()","*main"],"answer":1,"explanation":"The # symbol is used for an ID selector in CSS."},
+      {"id":"hc-06","question":"What is the correct way to link an external CSS file?","options":["<style src=\"style.css\">","<css href=\"style.css\">","<link rel=\"stylesheet\" href=\"style.css\">","<script href=\"style.css\">"],"answer":2,"explanation":"A link element in the document head connects an external stylesheet."},
+      {"id":"hc-07","question":"In the CSS box model, what is the space inside the border called?","options":["Margin","Padding","Outline","Gap"],"answer":1,"explanation":"Padding is the space between an element's content and its border."},
+      {"id":"hc-08","question":"Which HTML element is used to create a hyperlink?","options":["<a>","<link>","<href>","<url>"],"answer":0,"explanation":"The anchor element <a> creates hyperlinks, normally using the href attribute."},
+      {"id":"hc-09","question":"Which CSS layout system is designed for arranging items in one dimension?","options":["Float","Flexbox","Position only","Table layout"],"answer":1,"explanation":"Flexbox is a one-dimensional layout model for arranging items in a row or column."},
+      {"id":"hc-10","question":"Which attribute provides alternative text for an image?","options":["title","src","alt","description"],"answer":2,"explanation":"The alt attribute supplies a text alternative for an image."}
+    ]
+  },
+  "javascript": {
+    "title": "JavaScript",
+    "description": "Practise variables, functions, events and browser interaction.",
+    "icon": "JS",
+    "color": "amber",
+    "durationMinutes": 10,
+    "questions": [
+      {"id":"js-01","question":"Which keyword declares a block-scoped variable that can be reassigned?","options":["const","let","static","define"],"answer":1,"explanation":"let declares a block-scoped variable that can be reassigned."},
+      {"id":"js-02","question":"Which method selects the first element matching a CSS selector?","options":["document.querySelector()","document.getAll()","window.select()","document.css()"],"answer":0,"explanation":"document.querySelector() returns the first matching element."},
+      {"id":"js-03","question":"Which symbol is used for strict equality in JavaScript?","options":["=","==","===","!==="],"answer":2,"explanation":"=== compares both value and type without type coercion."},
+      {"id":"js-04","question":"Which method adds an item to the end of an array?","options":["push()","pop()","shift()","join()"],"answer":0,"explanation":"push() appends one or more items to the end of an array."},
+      {"id":"js-05","question":"Which event occurs when a user clicks an element?","options":["change","submit","click","load"],"answer":2,"explanation":"The click event is dispatched when an element is activated by a pointer click."},
+      {"id":"js-06","question":"What does JSON.parse() do?","options":["Converts an object to JSON text","Converts JSON text to a JavaScript value","Deletes a JSON file","Checks CSS syntax"],"answer":1,"explanation":"JSON.parse() parses a JSON string and creates the corresponding JavaScript value."},
+      {"id":"js-07","question":"Which statement is used to repeat code while a condition is true?","options":["if","switch","while","return"],"answer":2,"explanation":"A while loop repeats its body while its condition evaluates to true."},
+      {"id":"js-08","question":"What does addEventListener() do?","options":["Adds a CSS class","Registers an event handler","Creates an HTML file","Stops the browser"],"answer":1,"explanation":"addEventListener() attaches a function that runs when a specified event occurs."},
+      {"id":"js-09","question":"Which value represents the intentional absence of an object value?","options":["0","false","null","NaN"],"answer":2,"explanation":"null is an assignment value that represents an intentional absence of an object value."},
+      {"id":"js-10","question":"Which browser API can store key-value data across browser sessions?","options":["localStorage","alert()","console.log()","querySelector()"],"answer":0,"explanation":"localStorage stores string key-value pairs and persists them across browser sessions."}
+    ]
+  },
+  "c-programming": {
+    "title": "C Programming",
+    "description": "Test your understanding of C basics, loops and conditions.",
+    "icon": "C",
+    "color": "blue",
+    "durationMinutes": 10,
+    "questions": [
+      {"id":"c-01","question":"Which header file is commonly used for printf() and scanf()?","options":["<stdlib.h>","<stdio.h>","<math.h>","<string.h>"],"answer":1,"explanation":"stdio.h declares standard input and output functions such as printf() and scanf()."},
+      {"id":"c-02","question":"Which format specifier is used to read an int with scanf()?","options":["%f","%c","%d","%s"],"answer":2,"explanation":"%d is the conversion specifier for a signed decimal integer."},
+      {"id":"c-03","question":"Which operator gives the remainder after integer division?","options":["/","%","*","//"],"answer":1,"explanation":"The modulus operator % gives the remainder of integer division."},
+      {"id":"c-04","question":"Which loop is guaranteed to execute its body at least once?","options":["for","while","do-while","None of these"],"answer":2,"explanation":"A do-while loop checks its condition after executing the loop body."},
+      {"id":"c-05","question":"What is the index of the first element in a C array?","options":["0","1","-1","Depends on the array"],"answer":0,"explanation":"C arrays use zero-based indexing, so the first element is at index 0."},
+      {"id":"c-06","question":"Which keyword immediately exits a loop?","options":["skip","stop","break","continue"],"answer":2,"explanation":"break terminates the nearest enclosing loop or switch statement."},
+      {"id":"c-07","question":"What is the return type of the standard main function in modern C?","options":["void","int","char","float"],"answer":1,"explanation":"A hosted C program uses int main(void) or int main(int argc, char *argv[])."},
+      {"id":"c-08","question":"Which operator checks whether two values are equal?","options":["=","==","!=","<="],"answer":1,"explanation":"== is the equality comparison operator; = is assignment."},
+      {"id":"c-09","question":"Which character ends most C statements?","options":[":",".",";",","],"answer":2,"explanation":"A semicolon terminates most C statements."},
+      {"id":"c-10","question":"Which function is used to find the length of a C string?","options":["size()","length()","strlen()","count()"],"answer":2,"explanation":"strlen(), declared in string.h, returns the number of characters before the null terminator."}
+    ]
+  },
+  "computer-basics": {
+    "title": "Computer Fundamentals",
+    "description": "Review hardware, software, memory and computer concepts.",
+    "icon": "CPU",
+    "color": "mint",
+    "durationMinutes": 10,
+    "questions": [
+      {"id":"cf-01","question":"Which component is often called the brain of the computer?","options":["Monitor","CPU","Keyboard","SSD"],"answer":1,"explanation":"The CPU executes instructions and performs core processing operations."},
+      {"id":"cf-02","question":"Which memory is volatile?","options":["ROM","SSD","RAM","DVD"],"answer":2,"explanation":"RAM is volatile memory, so its contents are lost when power is removed."},
+      {"id":"cf-03","question":"Which of these is an operating system?","options":["Python","Linux","HTML","Oracle SQL"],"answer":1,"explanation":"Linux is an operating system kernel used in many operating-system distributions."},
+      {"id":"cf-04","question":"What is the full form of USB?","options":["Universal Serial Bus","United System Board","Uniform Storage Base","Universal System Backup"],"answer":0,"explanation":"USB stands for Universal Serial Bus, a standard for connecting devices."},
+      {"id":"cf-05","question":"Which device is primarily used to input text?","options":["Printer","Speaker","Keyboard","Projector"],"answer":2,"explanation":"A keyboard is an input device used to enter text and commands."},
+      {"id":"cf-06","question":"Which number system uses only 0 and 1?","options":["Decimal","Octal","Binary","Hexadecimal"],"answer":2,"explanation":"The binary number system has base 2 and uses digits 0 and 1."},
+      {"id":"cf-07","question":"Which unit is commonly used to measure processor clock frequency?","options":["Bytes","Hertz","Pixels","Volts per second"],"answer":1,"explanation":"Clock frequency is measured in hertz, often gigahertz for modern processors."},
+      {"id":"cf-08","question":"Which of these is an example of application software?","options":["Device driver","Web browser","BIOS firmware","Bootloader"],"answer":1,"explanation":"A web browser is application software used to access websites."},
+      {"id":"cf-09","question":"What does URL stand for?","options":["Uniform Resource Locator","Universal Record Link","Unified Routing Language","User Reference Location"],"answer":0,"explanation":"URL stands for Uniform Resource Locator, the address of a resource on the web."},
+      {"id":"cf-10","question":"Which storage device has no moving mechanical parts?","options":["HDD","SSD","Floppy disk","Magnetic tape"],"answer":1,"explanation":"A solid-state drive stores data in flash memory and has no spinning disk or moving read head."}
+    ]
+  }
+}
